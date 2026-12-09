@@ -1,0 +1,60 @@
+body {
+    background-color: black;
+}
+
+header {
+    position: relative;
+    bottom: 3vw;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header_name {
+    font-size: 4vw;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 3vw;
+    margin-top: auto;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #C9D1D9;
+}
+
+.parallelogram {
+    width: 100px;
+    height: 50px;
+    transform: skew(-40deg);
+    background: #C9D1D9;
+}
+
+.circle {
+     width: 400px;
+    height: 400px;
+ background: linear-gradient(160deg, #e2e8f0 0%, #94a3b8 60%, #475569 100%);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.circle::before {
+    content: "";
+    position: absolute;
+   width: 600px;
+    height: 600px;
+   background-color: linear-gradient(160deg, #e2e8f0 0%, #94a3b8 60%, #475569 100%);
+    border-radius: 50%;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
